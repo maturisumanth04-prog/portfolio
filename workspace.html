@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SUMANTH.OS · Sumanth Maturi's workspace</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://sumanthmaturiportfolio.netlify.app/">
+<meta name="theme-color" content="#141824">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Silkscreen&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/room.css">
+</head>
+<body class="workspace-fullscreen">
+<a class="skip" href="#mon-process" id="skiplink">Skip to my design process</a>
+
+<div id="boot" role="status" aria-live="polite">
+  <div class="bos">
+    <p class="logo-b">SUMANTH<span>.OS</span></p>
+    <ol id="bootlines"><li>&gt; INITIALISING WORKSPACE <b>OK</b></li><li>&gt; LOADING CREATIVE MODE <b>OK</b></li><li>&gt; TUNING THE RECORD PLAYER <b>OK</b></li><li class="ready">&gt; SYSTEM READY</li></ol>
+    <div class="load"><i><u id="lbar"></u></i><p><span class="dots">Loading</span><span id="lpct">0%</span></p></div>
+  </div>
+  <button class="skipi" id="skipBoot" type="button">Skip intro</button>
+</div>
+
+<main class="room" id="room" aria-label="Sumanth's workspace">
+ <div class="stage" id="stage" data-tod="day">
+  <div class="sky" aria-hidden="true"><div class="sun"></div><i class="cl" style="top:14%;left:5%;width:12%"></i><i class="cl" style="top:30%;left:40%;width:9%;animation-delay:-30s"></i><i class="cl" style="top:8%;left:70%;width:7%;animation-delay:-50s"></i><canvas id="city" width="204" height="124"></canvas></div>
+  <canvas class="pxl" id="bgc" width="480" height="270" aria-hidden="true"></canvas>
+  <div class="glass" aria-hidden="true"></div>
+  <div class="phrase a" aria-hidden="true">THINK / TEST /</div>
+  <div class="phrase b" aria-hidden="true">BUILD / REPEAT</div>
+  <div class="lit beam-l"></div>
+  <canvas id="chairc" width="48" height="90" aria-hidden="true"></canvas>
+  <div class="char" id="char"><div class="bob"><div class="flip"><div class="shadow"></div><div class="spr"></div><img class="front" src="assets/sumanth-front.png" alt=""><canvas class="prop mug" width="8" height="8" style="left:58%;top:22%"></canvas><canvas class="prop snack" width="8" height="8" style="left:56%;top:24%"></canvas><canvas class="prop book" width="10" height="8" style="left:50%;top:30%"></canvas><canvas class="prop can" width="10" height="8" style="left:62%;top:34%"></canvas></div></div><span class="notes" aria-hidden="true">♪ ♫</span></div>
+  <canvas class="pxl" id="deskc" width="480" height="270" aria-hidden="true"></canvas>
+  <canvas class="pxl" id="plantc" width="480" height="270" aria-hidden="true"></canvas>
+  <div class="marker" id="marker" aria-hidden="true"></div><p class="floormsg" id="floormsg" aria-live="polite"></p>
+  <div class="drawerface" data-f="0" style="left:1.46%;top:45.9%"></div><div class="drawerface" data-f="1" style="left:1.46%;top:57.4%"></div><div class="drawerface" data-f="2" style="left:1.46%;top:68.9%"></div><div class="drawerface" data-f="3" style="left:1.46%;top:80.4%"></div>
+  <div class="deskclock" id="deskclock" aria-hidden="true">--:--</div>
+  <button class="trophy" id="trophy" type="button" aria-label="Achievements: 20 case studies"><span class="tk">ACHIEVEMENTS</span><span class="tn"><b data-count="20">0</b><small>/20</small></span><span class="tbad" aria-hidden="true"></span><span class="tl">7 LIVE · 176 SCREENS</span></button>
+  <p class="say" id="say" aria-live="polite"></p>
+  <div class="tour" id="tour" role="dialog" aria-label="Room tour" aria-live="polite" hidden></div>
+
+  <button class="hs drw" data-d="0" style="left:1.46%;top:45.9%;width:8.8%;height:10.4%" data-tip="Live products" aria-label="Open drawer: Live products"></button>
+  <button class="hs drw" data-d="1" style="left:1.46%;top:57.4%;width:8.8%;height:10.4%" data-tip="App case studies" aria-label="Open drawer: App case studies"></button>
+  <button class="hs drw" data-d="2" style="left:1.46%;top:68.9%;width:8.8%;height:10.4%" data-tip="Web, pricing &amp; brand" aria-label="Open drawer: Web, pricing &amp; brand"></button>
+  <button class="hs drw" data-d="3" style="left:1.46%;top:80.4%;width:8.8%;height:10.4%" data-tip="Experience" aria-label="Open drawer: Experience"></button>
+  <button class="hs" id="plant" style="left:10.8%;top:51.9%;width:5.4%;height:41.5%" data-tip="Plant" aria-label="Plant: water it"></button>
+  <button class="hs low" id="win" style="left:26.7%;top:3.7%;width:46.7%;height:20%" data-tip="Window: daylight settings" aria-label="Window: daylight and time-of-day settings"></button>
+  <button class="hs low" id="shelf" style="left:83.7%;top:18.5%;width:15.4%;height:22.2%" data-tip="Skills shelf" aria-label="Skills shelf: tools and skills"></button>
+  <button class="hs" id="player" style="left:84.4%;top:66.2%;width:7.6%;height:7.4%" data-tip="Record player" aria-label="Open the record player"></button>
+  <button class="hs" id="jar" style="left:92.2%;top:66.2%;width:6.6%;height:7.4%" data-tip="Food tray" aria-label="Food tray: grab a snack"></button>
+  <button class="hs" id="mug" style="left:71.2%;top:61.8%;width:3%;height:5.6%" data-tip="Coffee" aria-label="Coffee: take a sip"></button>
+  <button class="hs" id="note" style="left:57.9%;top:64%;width:4.8%;height:3.6%" data-tip="Process notebook" aria-label="Open process notebook"></button>
+  <button class="hs" id="lamp" style="left:75.1%;top:52.6%;width:4.4%;height:14%" data-tip="Desk lamp" aria-label="Toggle the desk lamp" aria-pressed="true"></button>
+
+  <div class="mon" id="mon">
+    <div class="bez">
+      <div class="screen" id="screen">
+        <div class="off">· · ·</div>
+        <div class="os" id="os">
+          <div class="tabs" role="tablist" aria-label="Monitor apps">
+            <button role="tab" id="t-quest" aria-selected="true" aria-controls="mon-quest">Quest</button>
+            <button role="tab" id="t-process" aria-selected="false" aria-controls="mon-process">Process</button>
+            <button role="tab" id="t-work" aria-selected="false" aria-controls="mon-work">Work</button>
+            <button role="tab" id="t-about" aria-selected="false" aria-controls="mon-about">About</button>
+          </div>
+          <section class="pane on" id="mon-quest" role="tabpanel" aria-labelledby="t-quest" tabindex="-1">
+            <div class="title">
+              <div class="thud"><span>SUMANTH.OS ▸ GAMES</span><span id="tsave">NEW GAME</span></div>
+              <p class="tkick">Wanna know my design process?</p>
+              <h2 class="tlogo" aria-label="Design Quest"><span>DESIGN</span> <span>QUEST</span></h2>
+              <canvas id="attract" width="960" height="128" aria-hidden="true"></canvas>
+              <button class="cta" id="enter" type="button"><span class="caret" aria-hidden="true">▶</span> ENTER THE DESIGN QUEST</button>
+              <p class="tsub">I don't just design screens. I discover problems, understand people and build meaningful products.</p>
+              <p class="tkeys"><kbd>WASD</kbd> move <kbd>J</kbd> act <kbd>K</kbd> pulse <kbd>E</kbd> use <span>· 4 worlds · 1 boss · saves</span></p>
+            </div>
+          </section>
+          <section class="pane" id="mon-process" role="tabpanel" aria-labelledby="t-process" tabindex="-1"></section>
+          <section class="pane" id="mon-work" role="tabpanel" aria-labelledby="t-work" tabindex="-1"></section>
+          <section class="pane" id="mon-about" role="tabpanel" aria-labelledby="t-about" tabindex="-1"></section>
+        </div>
+        <div id="gameHome"></div>
+      </div>
+      <span class="brand">sumanth.os</span><span class="led"></span>
+    </div>
+    <div class="stand"></div>
+  </div>
+
+  <div class="lit lamp-l"></div><div class="lit neon-l"></div><div class="lit led-l"></div><div class="lit mglow"></div>
+  <div class="amb"></div><div class="vig"></div><div class="dimmer"></div>
+
+  <header class="who"><img class="logo" src="assets/logo.svg" alt=""><h1>Sumanth Maturi</h1></header>
+  <div class="bar">
+    <div class="tile avail"><small>Product · UX/UI designer</small><b><i aria-hidden="true"></i>Open to work</b></div>
+    <div class="tile local-clock" title="Your local time"><small>LOCAL TIME · <span id="tzName">Local</span></small><b id="loc">--:--</b></div>
+    <a class="lnk" href="https://www.linkedin.com/in/sumanth-maturi-b0568623b/">LinkedIn</a>
+    <a class="lnk pri" id="mailBtn" href="mailto:sumanthmaturi04@gmail.com" title="sumanthmaturi04@gmail.com">Email</a>
+    <a class="lnk" href="Sumanth-Maturi-Resume.pdf">Résumé (PDF)</a>
+  </div>
+  <nav class="room-nav" id="roomNav" aria-label="Workspace section navigation">
+    <button class="room-nav-btn" id="roomPrev" type="button" aria-label="Previous workspace section" disabled><span aria-hidden="true">←</span><span>BACK</span></button>
+    <span class="room-nav-state" id="roomNavState" aria-live="polite">01 / 04 · QUEST</span><span class="room-nav-hint" aria-hidden="true">ALT + ← / →</span>
+    <button class="room-nav-btn next" id="roomNext" type="button" aria-label="Next workspace section"><span>NEXT</span><span aria-hidden="true">→</span></button>
+  </nav>
+  <button class="chatbtn" id="chatBtn" type="button" aria-expanded="false" aria-controls="chat"><svg viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="#A64DFF" d="M1 1h10v7H5l-2 2V8H1z"/><path fill="#CCFF00" d="M3 4h1v1H3zM6 4h1v1H6zM9 4h1v1H9z"/></svg>Ask about Sumanth</button>
+  <div class="chat" id="chat" role="dialog" aria-label="SUMANTH.AI briefing assistant">
+    <header><canvas id="portrait" width="24" height="24" aria-hidden="true"></canvas><div><b>SUMANTH.AI</b><small id="chatMode">OFFLINE · answers from his résumé</small></div><button class="x" id="chatX" type="button" aria-label="Close assistant">✕</button></header>
+    <div class="msgs" id="msgs" aria-live="polite"></div>
+    <div class="sugg" id="sugg" aria-label="Choices"></div>
+    <form id="chatF"><label class="sr" for="chatIn">Ask a question</label><span class="prompt-c" aria-hidden="true">&gt;</span><input id="chatIn" autocomplete="off" maxlength="400" placeholder="ask about his work, process, tools…"><button type="submit">ENTER ↵</button></form>
+  </div>
+  <div class="pop" id="pop" role="dialog" aria-modal="false" aria-labelledby="popH"><button class="x" id="popX" type="button" aria-label="Close">✕</button><div id="popB"></div></div>
+  <button class="skipintro" id="skipIntro" type="button" hidden>Skip intro</button>
+ </div>
+ <nav class="tabchips" aria-label="Room objects"><button type="button" data-open="#trophy">Achievements</button><button type="button" data-open=".drw[data-d='0']">Live products</button><button type="button" data-open="#shelf">Skills</button><button type="button" data-open="#player">Music</button><button type="button" data-open="#jar">Food tray</button><button type="button" data-open="#chatBtn">Ask</button></nav>
+ <audio id="aud" preload="none"></audio>
+</main>
+
+<div class="mob" id="mob">
+  <header>
+    <img src="assets/sumanth-front.png" alt="Sumanth's pixel-art character">
+    <div><h1 style="display:flex;gap:8px;align-items:center"><img class="logo" src="assets/logo.svg" alt="" style="width:34px;height:34px">Sumanth Maturi</h1><p>Product Designer · UX/UI Designer</p><div class="chips"><span class="chip">Bengaluru, India</span><span class="chip g">Open to remote</span><span class="chip" id="mIst">IST --:--</span></div></div>
+  </header>
+  <p style="padding:4px 16px 0;margin:0">Product and UX designer with 2.6 years of experience designing and shipping end-to-end digital products across fintech, HRMS, enterprise, edtech and AI-driven platforms, with hands-on frontend skills.</p>
+  <div class="mlinks">
+    <a href="Sumanth-Maturi-Resume.pdf">Résumé (PDF)</a>
+    <a href="https://www.linkedin.com/in/sumanth-maturi-b0568623b/">LinkedIn</a>
+    <a href="mailto:sumanthmaturi04@gmail.com" id="mMail">Email</a>
+    <a href="tel:+919494340266">Call</a>
+  </div>
+  <nav class="mtabs" role="tablist" aria-label="Sections">
+    <button role="tab" aria-selected="true" data-mt="work">Work</button>
+    <button role="tab" aria-selected="false" data-mt="quest">Quest</button>
+    <button role="tab" aria-selected="false" data-mt="ask">Ask</button>
+    <button role="tab" aria-selected="false" data-mt="about">About</button>
+  </nav>
+  <section class="mp on" id="mp-work"></section>
+  <section class="mp" id="mp-quest">
+    <h2>Wanna know my design process?</h2>
+    <p>An optional, simplified game: play through Discover, Define, Develop and Deliver, then validate the final boss, Target User Requirements.</p>
+    <button class="btn pri" id="mPlay" type="button">Enter the Design Quest →</button>
+    <div class="mgame" id="mgame"></div>
+    <div id="mProcess"></div>
+  </section>
+  <section class="mp" id="mp-ask"><h2>Ask about Sumanth</h2><div id="mChatHome"></div></section>
+  <section class="mp" id="mp-about"></section>
+</div>
+
+<div id="gameRoot" hidden>
+ <div class="game" id="game" role="application" aria-label="Design Quest game">
+  <div class="gtop">
+    <div class="lvn" id="hLvl">Quest map</div>
+    <div class="mtr" title="Focus"><span class="lb">FOCUS</span><i><u id="hp"></u></i></div>
+    <div class="mtr en" title="Energy"><span class="lb">ENERGY</span><i><u id="en"></u></i></div>
+    <div class="mtr">XP <b id="xp" style="color:#CCFF00;font-weight:400">0</b></div>
+    <button class="gb" id="bBoard" type="button">Board</button>
+    <button class="gb" id="bPause" type="button" aria-label="Pause">II</button>
+    <button class="gb" id="bMute" type="button">SFX</button>
+    <button class="gb ret" id="bExit" type="button">Exit to workspace</button>
+  </div>
+  <div class="gmain" id="gmain">
+    <canvas id="cv" tabindex="0" aria-label="Game view"></canvas>
+    <div class="gobj" id="obj"></div>
+    <div class="prompt" id="prompt"></div>
+    <div class="ovl" id="ovl"><div class="card" id="ovlc"></div></div>
+    <div class="touch" id="touch">
+      <div class="joy" id="joy"><i id="knob"></i></div>
+      <div class="tbtns">
+        <button class="tb" data-k="shift" type="button">RUN</button>
+        <button class="tb" data-k="e" type="button">E</button>
+        <button class="tb k" data-k="k" type="button">K</button>
+        <button class="tb" data-k="esc" type="button">II</button>
+        <button class="tb" data-k=" " type="button">JUMP</button>
+        <button class="tb j" data-k="j" type="button">J</button>
+      </div>
+    </div>
+  </div>
+  <div class="gbot">
+    <div class="inv" id="inv" aria-label="Badges"></div>
+    <span class="keys small">WASD move · Space dodge · J act · K pulse · E use</span>
+    <span class="cd">PULSE <b id="cdk">READY</b></span>
+  </div>
+ </div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/cases.js"></script>
+<script src="js/paint.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/room.js"></script>
+<script src="js/character.js"></script>
+<script src="js/music.js"></script>
+<script src="js/assistant.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/game.js"></script>
+<script>boot();
+(function(){const q=new URLSearchParams(location.search).get('open');if(!q)return;const go=()=>{if(!$('#mon').classList.contains('on')||CH.intro){setTimeout(go,200);return}if(q==='play')launch();else if(q==='chat')openChat();else if(q==='tour')startTour()};setTimeout(go,300)})();</script>
+</body>
+</html>
